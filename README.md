@@ -46,4 +46,4 @@
 
 ### 📫 Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arda-kalkan-4bb106259/)
-* **Email:** `mailadresin@example.com`
+* **Emails:** `ardakalkan19@gmail.com` or `arda.kalkan2@std.yeditepe.edu.tr`
