@@ -38,8 +38,9 @@
 
 ### 📊 GitHub Stats
 
-![Arda's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ardaka19&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ardaka19&layout=compact&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=Ardaka19&theme=tokyonight&hide_border=true)
+
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ardaka19&theme=tokyonight)
 
 ---
 
